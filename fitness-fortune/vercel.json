@@ -1,0 +1,15 @@
+{
+    "buildCommand": "npm run build",
+    "outputDirectory": "dist",
+    "env": {
+        "VITE_API_URL": {
+            "description": "Backend API URL",
+            "placeholder": "https://your-backend.railway.app/api"
+        }
+    },
+    "functions": {
+        "api/**": {
+            "runtime": "nodejs18.x"
+        }
+    }
+}
